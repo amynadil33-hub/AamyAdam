@@ -1,0 +1,5 @@
+project_id = "aamyadam"
+
+[functions.social-sync]
+# The function checks either the x-sync-secret header (cron) or an admin JWT itself.
+verify_jwt = false
