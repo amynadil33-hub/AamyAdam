@@ -58,7 +58,7 @@ function Legacy({ s }: { s: Section }) {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-14 md:px-6 lg:grid-cols-12 lg:py-20">
         <figure className="lg:col-span-5">
           <div className="rotate-[-2.5deg] bg-card p-3 pb-4 shadow-lg ring-1 ring-border">
-            <CmsImage image={s.image('image')} sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/5] w-full sepia-[.35]" />
+            <CmsImage image={s.image('image')} sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[441/289] w-full sepia-[.18]" />
             {s.text('caption') ? (
               <figcaption className="pt-3 text-center font-serif text-lg text-muted-foreground italic">{s.text('caption')}</figcaption>
             ) : null}

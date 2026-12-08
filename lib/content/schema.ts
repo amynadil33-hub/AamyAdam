@@ -347,8 +347,8 @@ export const PAGES: PageDef[] = [
           heading: 'A legacy in every stitch',
           body:
             'My mother, Sarangu Shameema Easa, is the heart of my embroidery journey. Her creativity, patience and love for handcrafted beauty inspired me from a young age. What I teach today is my way of carrying her legacy forward: keeping the craft alive, while making it easy and welcoming for a new generation of makers.',
-          image: img('/images/heritage-portrait.png', 'Archival-style portrait of a woman embroidering'),
-          caption: 'Sample image. Replace with a family photograph.',
+          image: img('/images/heritage-portrait.png', 'Sarangu Shameema Easa sewing by hand'),
+          caption: '',
         },
       },
       {

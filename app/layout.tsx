@@ -23,14 +23,11 @@ export const metadata: Metadata = {
   },
   description:
     'Learn free-motion embroidery on the sewing machine you already own. Courses, free tutorials and embroidered work by Amila "Aamy" Adam, Maldives.',
-  generator: 'v0.app',
+  applicationName: 'Aamyadam Embroidery',
   icons: {
-    icon: [
-      { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },
-      { url: '/icon-dark-32x32.png', media: '(prefers-color-scheme: dark)' },
-      { url: '/icon.svg', type: 'image/svg+xml' },
-    ],
-    apple: '/apple-icon.png',
+    icon: [{ url: '/aamyadam-icon-32x32.png', type: 'image/png', sizes: '32x32' }],
+    shortcut: '/aamyadam-icon-32x32.png',
+    apple: [{ url: '/aamyadam-apple-icon.png', type: 'image/png', sizes: '180x180' }],
   },
 }
 
